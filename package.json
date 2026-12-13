@@ -53,7 +53,7 @@
   },
   "devDependencies": {
     "@form8ion/eslint-config-vitest": "1.1.0",
-    "@rollup/plugin-node-resolve": "16.0.3",
+    "@rollup/plugin-node-resolve": "16.1.0",
     "@travi/any": "3.3.0",
     "@travi/eslint-config": "5.0.17",
     "ban-sensitive-files": "1.10.11",
